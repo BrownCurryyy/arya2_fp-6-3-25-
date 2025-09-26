@@ -1,0 +1,121 @@
+body {
+    background-image: url('arya2background.jpeg');
+    background-size:auto;
+    background-position: center;
+    background-attachment: fixed;
+}
+body {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+}
+h1 {
+    font-family: 'Courier New', monospace;
+    color: #afd32f;
+    font-weight: 909;
+    font-family:sans-serif;
+    background-color: #0c8812;
+    background-blend-mode:color-burn;
+}
+h2 {
+    font-family: 'Georgia', serif;
+    color: #d21935;
+}
+h3{
+    font-family: 'Lucida Sans';
+    text-decoration-line: underline;
+    font-style: oblique;
+    text-decoration-color: #f0f0f0;
+    color: rgb(238, 234, 12);
+}
+h4{
+    position: fixed;
+    position:static;
+}
+ul, dl, ol {
+    display: inline-block;
+    text-align: left;
+}
+main {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.section-container {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    width: 80%;
+    margin: auto;
+    position-anchor:initial;
+}
+section, article {
+    background: #e9f7be;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    max-width: 45%;
+}
+nav ul li {
+    text-decoration: none;
+    color: #cc7700;
+    font-weight: bold;
+}
+footer {
+    margin-top: 20px;
+    padding: 10px;
+    background: #6bbeeb;
+    color: white;
+    border-radius: 5px;
+}
+h4{
+    background-color: rgb(176, 213, 246);
+    border-radius: 25px;
+}
+.songs-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Creates flexible columns */
+    gap: 100px;
+    justify-content:center;
+    padding: 10px;
+}
+
+.song {
+    text-emphasis-style:inherit;
+    text-align: center;
+}
+.song img {
+    width: 110%;
+    border-radius: 40px;
+}
+
+.song h3 {
+    margin-top: 10px;
+}
+
+.song a {
+    text-decoration: none;
+    color: #0c8812;
+    font-weight: bold;
+}
+figure{
+    border: 20px; 
+    border:#f0f0f0;
+}
+.figre-al{
+    justify-content:right;
+    padding: 10px;
+    border-color: rgb(15, 206, 206);
+    border-radius: 100px;
+}
+.navi{
+    float: right;
+    clear: left;
+    background-color: #07cee8;
+    color: gold;
+    font-size: small;
+    border-radius: 45px;
+    text-align: center;
+}
